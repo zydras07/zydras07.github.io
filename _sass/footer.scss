@@ -1,7 +1,7 @@
 .footer {
   border-top: 1px solid;
-  padding-bottom: 5px;
   background-color: #282828;
+  padding: 12px 24px;
   position: fixed;
   bottom: 0;
   left: 0;
@@ -12,6 +12,16 @@
   list-style: none;
   display: flex;
   justify-content: center;
-  gap: 5rem;
+  gap: clamp(1rem, 25vw, 30rem);
   padding: 0;
+}
+
+@media (max-width: 460px) {
+  .social-media-list a .social-text {
+    display: none;
+  }
+
+  .social-media-list a {
+    font-size: 2em;
+  }
 }
