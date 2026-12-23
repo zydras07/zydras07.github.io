@@ -1,2 +1,22 @@
-title: Izzy's Website
-description: Izzy has a website, and this is it.
+title: Izzy Gupta
+description: Izzy's website.
+url: https://zydras07.github.io/
+author: zydras07
+email: s2773546@ed.ac.uk
+
+sass:
+  sass_dir: _sass
+ 
+plugins:
+  - jekyll-feed
+  - jekyll-paginate-v2
+  - jekyll-seo-tag
+
+social_links:
+  - title: s2773546@ed.ac.uk
+    icon: envelope
+    style: solid
+    url: "mailto:{{ site.email }}"
+  - title: zydras07
+    icon: github
+    url: "https://github.com/zydras07"

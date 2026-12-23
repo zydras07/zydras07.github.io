@@ -1,0 +1,65 @@
+@font-face {
+  font-family: "UnifontExMono";
+  src: url("../assets/fonts/font/UnifontExMono.tff");
+}
+
+/* Base */
+html {
+  font-size: 24px;
+}
+
+/* 01 Font family */
+
+body {
+  font-family: "UnifontExMono", monospace;
+}
+
+/* 03 Spacing */
+
+.main-content {
+  padding-bottom: 30px;
+  padding-left: 10px;
+  line-height: 30px;
+}
+
+.main-content h2 {
+  padding-bottom: 5px;
+}
+
+header h1, h5 {
+  display: inline;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* 04 Color and contrast */
+
+body {
+  color: #d5c4a1;           
+  background-color: #282828;
+}
+
+h1,
+h2,
+strong {
+  color: #ebdbb2;
+}
+
+header h5 {
+  font-weight: lighter;
+}
+
+/* 05 Balance */
+
+code {
+  padding: 2px 4px;
+  vertical-align: text-bottom;
+}
+
+/* 06 Primary color */
+
+a {
+  color: #d65d0e;
+}

@@ -1,0 +1,12 @@
+source "https://rubygems.org"
+ruby "3.4.10"
+gem "jekyll", "~> 4.3"
+gem "jekyll-feed"
+gem "jekyll-paginate-v2"
+gem "jekyll-seo-tag"
+gem "webrick"
+
+gem "csv", "~> 3.3"
+gem "base64", "~> 0.3.0"
+gem "bigdecimal", "~> 4.1"
+gem "erb", "~> 6.1"

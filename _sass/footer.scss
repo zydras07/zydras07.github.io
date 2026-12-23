@@ -1,0 +1,18 @@
+.footer {
+  border-top: 1px solid;
+  padding-left: 10px;
+  margin-bottom: 5px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.social-media-list {
+  list-style: none;
+  display: flex;
+  gap: 5rem;
+  padding: 0;
+  justify-content: center;
+}
+
