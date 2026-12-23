@@ -5,7 +5,7 @@
 }
 /* Base */
 html {
-  font-size: 24px;
+  font-size: 16px;
 }
 
 /* 01 Font family */
@@ -17,7 +17,7 @@ body {
 .main-content {
   padding-bottom: 30px;
   padding-left: 20px;
-  line-height: 30px;
+  line-height: 20px;
 }
 
 .main-content h2 {
@@ -57,8 +57,8 @@ a {
 
 .footer {
   border-top: 1px solid;
-  padding-left: 10px;
-  margin-bottom: 5px;
+  padding-bottom: 5px;
+  background-color: #282828; /* same as body */
   position: fixed;
   bottom: 0;
   left: 0;
@@ -68,9 +68,9 @@ a {
 .social-media-list {
   list-style: none;
   display: flex;
+  justify-content: center;
   gap: 5rem;
   padding: 0;
-  justify-content: center;
 }
 
 .header {
