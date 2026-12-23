@@ -15,7 +15,7 @@ body {
 /* 03 Spacing */
 .main-content {
   padding-bottom: 30px;
-  padding-left: 10px;
+  padding-left: 20px;
   line-height: 30px;
 }
 
@@ -78,6 +78,7 @@ a {
 
 .header {
   padding-top: 20px;
+  padding-left: 15px;
 }
 
 .header nav {
