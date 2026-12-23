@@ -16,7 +16,7 @@ social_links:
   - title: izzygupta@outlook.com
     icon: envelope
     style: solid
-    url: "mailto:{{ site.email }}"
+    url: "mailto:izzygupta@outlook.com"
   - title: zydras07
     icon: github
     url: "https://github.com/zydras07"
