@@ -1,19 +1,16 @@
 /* Adapted from https://github.com/tajacks/lightspeed */
 
 @font-face {
-  font-family: "UnifontExMono";
-  src: url("../assets/fonts/font/UnifontExMono.tff");
+  font-family: "unifontex-mono";
+  src: url("/assets/fonts/UnifontExMono.ttf");
 }
 
 /* Base */
-html {
-  font-size: 16px;
-}
 
 /* 01 Font family */
 
 body {
-  font-family: "UnifontExMono", monospace;
+  font-family: "unifontex-mono", monospace;
 }
 
 /* 02 Spacing */
@@ -24,12 +21,9 @@ body {
   line-height: 20px;
 }
 
-.main-content h2 {
-  padding-bottom: 5px;
-}
-
-header h1, h5 {
+header h1, h2, h3, h4, h5 {
   display: inline;
+  font-weight: normal;
 }
 
 a {
