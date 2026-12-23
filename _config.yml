@@ -2,7 +2,7 @@ title: Izzy Gupta
 description: Izzy's website.
 url: https://zydras07.github.io/
 author: zydras07
-email: s2773546@ed.ac.uk
+email: izzygupta@outlook.com
 
 sass:
   sass_dir: _sass
@@ -13,7 +13,7 @@ plugins:
   - jekyll-seo-tag
 
 social_links:
-  - title: s2773546@ed.ac.uk
+  - title: izzygupta@outlook.com
     icon: envelope
     style: solid
     url: "mailto:{{ site.email }}"
