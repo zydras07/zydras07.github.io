@@ -4,12 +4,14 @@
   src: url("/assets/fonts/UnifontExMono.ttf");
 }
 /* Base */
-/* 01 Font family */
-body {
+html {
+  font-size: 16px;
   font-family: "unifontex-mono", monospace;
+  max-width: 55rem;
+  margin-inline: round(down, max(0px, (100% - 55rem) / 2), 1px);
 }
 
-/* 02 Spacing */
+/* 01 Spacing */
 .main-content {
   padding-bottom: 30px;
   padding-left: 20px;
@@ -26,25 +28,23 @@ a {
   text-decoration: none;
 }
 
-/* 03 Color and contrast */
+/* 02 Color and contrast */
 body {
   color: #d5c4a1;
   background-color: #282828;
 }
 
-h1,
-h2,
-strong {
+h1, h2, strong {
   color: #ebdbb2;
 }
 
-/* 04 Balance */
+/* 03 Balance */
 code {
   padding: 2px 4px;
   vertical-align: text-bottom;
 }
 
-/* 05 Primary color */
+/* 04 Primary color */
 a {
   color: #d65d0e;
 }
@@ -63,7 +63,7 @@ a {
   list-style: none;
   display: flex;
   justify-content: center;
-  gap: clamp(1rem, 25vw, 30rem);
+  gap: clamp(1rem, 25vw, 20rem);
   padding: 0;
 }
 
@@ -76,7 +76,7 @@ a {
   }
 }
 .header {
-  padding-top: 20px;
+  padding-top: 30px;
   padding-left: 15px;
 }
 
