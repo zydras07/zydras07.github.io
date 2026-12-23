@@ -1,3 +1,5 @@
+/* Adapted from https://github.com/tajacks/lightspeed */
+
 @font-face {
   font-family: "UnifontExMono";
   src: url("../assets/fonts/font/UnifontExMono.tff");
@@ -14,7 +16,7 @@ body {
   font-family: "UnifontExMono", monospace;
 }
 
-/* 03 Spacing */
+/* 02 Spacing */
 
 .main-content {
   padding-bottom: 30px;
@@ -34,7 +36,7 @@ a {
   text-decoration: none;
 }
 
-/* 04 Color and contrast */
+/* 03 Color and contrast */
 
 body {
   color: #d5c4a1;           
@@ -47,18 +49,14 @@ strong {
   color: #ebdbb2;
 }
 
-header h5 {
-  font-weight: lighter;
-}
-
-/* 05 Balance */
+/* 04 Balance */
 
 code {
   padding: 2px 4px;
   vertical-align: text-bottom;
 }
 
-/* 06 Primary color */
+/* 05 Primary color */
 
 a {
   color: #d65d0e;

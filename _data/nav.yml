@@ -2,3 +2,5 @@
   link: /
 - name: Posts
   link: /posts
+- name: CV
+  link: /assets/pdfs/cv.pdf
