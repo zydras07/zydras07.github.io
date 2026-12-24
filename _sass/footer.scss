@@ -12,8 +12,8 @@
   list-style: none;
   display: flex;
   justify-content: center;
-  gap: round(down, clamp(1rem, 25vw, 20rem), 2px);
-  width: round(down, 100%, 2px);
+  gap: unquote("round(down, clamp(1rem, 25vw, 20rem), 2px)");
+  width: unquote("round(down, 100%, 2px)");
   padding: 0;
 }
 
