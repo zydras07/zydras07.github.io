@@ -3,7 +3,7 @@ layout: default
 title: Home
 ---
 
-Hi, I'm Izzy, a BSc Computer Science and Mathematics student at the University of Edinburgh. 
+Hi! I'm Izzy, a BSc Computer Science and Mathematics student at the University of Edinburgh. 
 I'm interested in things sometimes.  
 <br>
 

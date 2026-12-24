@@ -63,7 +63,8 @@ a {
   list-style: none;
   display: flex;
   justify-content: center;
-  gap: clamp(1rem, 25vw, 20rem);
+  gap: round(down, clamp(1rem, 25vw, 20rem), 2px);
+  width: round(down, 100%, 2px);
   padding: 0;
 }
 
